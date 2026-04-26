@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="gavelGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a57a40"/>
+      <stop offset="100%" stop-color="#6c4514"/>
+    </linearGradient>
+  </defs>
+  <!-- gavel head -->
+  <rect x="40" y="60" width="120" height="32" rx="8" ry="8" fill="url(#gavelGradient)"/>
+  <!-- gavel handle -->
+  <rect x="120" y="80" width="20" height="120" rx="10" ry="10" fill="url(#gavelGradient)" transform="rotate(30 130 140)"/>
+  <!-- sound block -->
+  <rect x="38" y="160" width="140" height="16" rx="6" ry="6" fill="#8a5b1f"/>
+  <rect x="48" y="176" width="120" height="12" rx="6" ry="6" fill="#b88f5b"/>
+  <!-- text -->
+  <text x="50%" y="225" text-anchor="middle" font-family="Segoe UI, Tahoma, Geneva, Verdana, sans-serif" font-size="42" font-weight="800" fill="#4a2e10">CLEAR</text>
+  <text x="50%" y="255" text-anchor="middle" font-family="Segoe UI, Tahoma, Geneva, Verdana, sans-serif" font-size="42" font-weight="800" fill="#a57a40">BID</text>
+</svg>
